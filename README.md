@@ -1,62 +1,87 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6DD5FA,100:2980B9&height=200&section=header&text=Hi%20there,%20I'm%20Lekhan%20👋&fontSize=38&fontColor=ffffff&animation=fadeIn&desc=Fresh%20Grad%20%7C%20Turning%20Data%20Into%20Decisions&descAlignY=60&descSize=18" />
+<div align="center">
+
+<img src="./assets/coding-room-loop.gif" width="100%" alt="banner gif" />
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=58A6FF&center=true&vCenter=true&width=550&lines=Hi+there%2C+I'm+Lekhan+S+%F0%9F%91%8B;Recent+Graduate;Learning+Data+Analytics+%26+ML;Always+curious%2C+always+building" alt="Typing SVG" />
+
+<p>
+  <img src="https://img.shields.io/badge/-Data%20Analytics-58A6FF?style=flat-square" />
+  <img src="https://img.shields.io/badge/-Machine%20Learning-58A6FF?style=flat-square" />
+  <img src="https://img.shields.io/badge/-Python%20Full%20Stack-58A6FF?style=flat-square" />
+  <img src="https://img.shields.io/badge/-DSA-58A6FF?style=flat-square" />
 </p>
 
-<h3 align="center">🎓 Fresh Grad exploring where I fit — right now that's Data Analytics & Python Full Stack</h3>
+</div>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?lines=Learning+Data+Analytics...;Building+with+Python+%26+SQL...;Exploring+Full+Stack+Dev...;Always+up+for+a+new+challenge!;&font=Fira+Code&center=true&width=500&height=45&color=2980B9&vCenter=true&size=22" />
-</p>
+---
 
-- 🌱 Currently learning **Data Analytics** and **Python Full Stack Development**
+<div align="center">
+
+<p><em>"First, solve the problem. Then, write the code."</em> — John Johnson</p>
+
+</div>
+
+---
+
+### 🧑‍💻 About Me
+
+- 🎓 Fresh Grad exploring where I fit — right now that's Data Analytics & Python Full Stack
+- 🌱 Currently learning **Data Analytics, Machine Learning, and DSA**
 - 🛠️ Comfortable with **Python, SQL, PostgreSQL, Pandas, TensorFlow, HTML, CSS**
-- 🎯 Still figuring out my exact path — open to opportunities across data & dev
+- 🎯 Open to opportunities across data & dev
 - 📫 Reach me at **lekhan269@gmail.com**
-- 🔗 Connect on [LinkedIn](https://www.linkedin.com/in/lekhan-s/)
+- 💬 Always open to connect and collaborate
 
-<br>
+<div align="center">
+
+<a href="https://www.linkedin.com/in/lekhan-s/" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="linkedin" height="40" width="40" /></a>&nbsp;&nbsp;
+<a href="https://www.instagram.com/lekhan___s/" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="instagram" height="40" width="40" /></a>&nbsp;&nbsp;
+<a href="https://leetcode.com/u/Mt9xzTpB9X/" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="leetcode" height="40" width="40" /></a>&nbsp;&nbsp;
+<a href="mailto:lekhan269@gmail.com" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/gmail.svg" alt="gmail" height="40" width="40" /></a>
+
+</div>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/LRANUL/docs/c2f6b7f68622266cf628b1773c98871e4d967261/assets/images/help/writing/base-octocat.gif" width="200"/>
 </p>
 
-### 🧰 Languages & Tools
+---
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" title="Python" alt="Python" width="45" height="45"/>&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" title="PostgreSQL" alt="PostgreSQL" width="45" height="45"/>&nbsp;
-  <img src="https://www.vectorlogo.zone/logos/mysql/mysql-icon.svg" title="SQL" alt="SQL" width="45" height="45"/>&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" title="Pandas" alt="Pandas" width="45" height="45"/>&nbsp;
-  <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" title="TensorFlow" alt="TensorFlow" width="45" height="45"/>&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" title="HTML5" alt="HTML5" width="45" height="45"/>&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" title="CSS3" alt="CSS3" width="45" height="45"/>&nbsp;
-</p>
+### 🛠️ Languages & Tools
 
-<br>
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,mysql,postgres,tensorflow,docker,git" height="48" />
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" alt="numpy" height="48" width="48" />
+<img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" height="48" width="48" />
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="HTML5" height="48" width="48" />
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="CSS3" height="48" width="48" />
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" height="28" />
+
+</div>
+
+---
 
 ### 📊 GitHub Stats
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Lekhan-Blaze&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=false" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lekhan-Blaze&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=false&layout=compact" />
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Lekhan-Blaze&theme=tokyonight&hide_border=false" />
-</p>
+<img src="https://github-readme-stats.vercel.app/api?username=Lekhan-Blaze&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=false" width="48%" />
+<img src="https://streak-stats.demolab.com/?user=Lekhan-Blaze&theme=tokyonight&hide_border=true" width="48%" />
 
-<br>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lekhan-Blaze&theme=tokyonight&hide_border=true&layout=compact" width="48%" />
 
-### 🤝 Connect with me
+</div>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/lekhan-s/" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="linkedin" width="35" height="35"/>
-  </a>&nbsp;
-  <a href="mailto:lekhan269@gmail.com" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/gmail.svg" alt="gmail" width="35" height="35"/>
-  </a>
-</p>
+---
+
+<div align="center">
+
+[![](https://visitcount.itsvg.in/api?id=Lekhan-blaze&icon=5&color=0)](https://visitcount.itsvg.in)
+
+</div>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2980B9,100:6DD5FA&height=100&section=footer" />
