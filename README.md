@@ -16,9 +16,13 @@
 
 <br>
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/LRANUL/docs/c2f6b7f68622266cf628b1773c98871e4d967261/assets/images/help/writing/base-octocat.gif" width="200"/>
+</p>
+
 ### 🧰 Languages & Tools
 
-<p align="left">
+<p align="center">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" title="Python" alt="Python" width="45" height="45"/>&nbsp;
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" title="PostgreSQL" alt="PostgreSQL" width="45" height="45"/>&nbsp;
   <img src="https://www.vectorlogo.zone/logos/mysql/mysql-icon.svg" title="SQL" alt="SQL" width="45" height="45"/>&nbsp;
@@ -38,7 +42,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Lekhan-Blaze&theme=tokyonight&hide_border=false" />
+  <img src="https://streak-stats.demolab.com/?user=Lekhan-Blaze&theme=tokyonight&hide_border=false" />
 </p>
 
 <br>
