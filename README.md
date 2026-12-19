@@ -49,9 +49,10 @@
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Lekhan-blaze&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="contribution graph" />
+<img src="https://ghchart.rshah.org/58A6FF/Lekhan-blaze" width="100%" alt="contribution calendar" />
 
 </div>
+
 ---
 
 ### 🤝 Let's Connect
