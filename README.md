@@ -37,7 +37,7 @@
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,fastapi,react,docker,git,postgres" height="48" />
+<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,fastapi,docker,git,postgres" height="48" />
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" alt="numpy" height="48" width="48" />
 <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" height="48" width="48" />
 
@@ -49,11 +49,9 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Lekhan-blaze&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=false" width="48%" />
-<img src="https://streak-stats.demolab.com/?user=Lekhan-blaze&theme=tokyonight&hide_border=true" width="48%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Lekhan-blaze&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="contribution graph" />
 
 </div>
-
 ---
 
 ### 🤝 Let's Connect
