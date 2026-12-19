@@ -62,6 +62,6 @@
 
 <br/><br/>
 
-<p><em>"First, solve the problem. Then, write the code."</em> — John Johnson</p>
+<p><em>"Silence is the art of knowing your worth....."</em> — Me😁</p>
 
 </div>
