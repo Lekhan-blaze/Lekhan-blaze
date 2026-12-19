@@ -45,13 +45,10 @@
 
 ---
 
-### 📊 GitHub Stats
+### 🏔️ Beyond Code
 
-<div align="center">
-
-<img src="https://ghchart.rshah.org/58A6FF/Lekhan-blaze" width="100%" alt="contribution calendar" />
-
-</div>
+- 🥾 **Assistant Trek Leader, Indiahikes:** lead groups of school students on organized treks
+- 🤝 **Volunteer Organizer:** help run college branch events and activities
 
 ---
 
